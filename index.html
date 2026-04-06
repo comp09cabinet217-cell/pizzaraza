@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzeria Delizioso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">🍕 Pizza<span>RedWhite</span></div>
+        <ul>
+            <li><a href="#" onclick="showPage('menu')">Меню</a></li>
+            <li><a href="#" onclick="showPage('registration')">Реєстрація</a></li>
+            <li><a href="#" onclick="showPage('admin')">Учасники</a></li>
+        </ul>
+    </nav>
+
+    <section id="menu" class="page active">
+        <h1>Наше Меню</h1>
+        <div class="pizza-grid">
+            <div class="pizza-card">
+                <img src="https://images.unsplash.com/photo-1574071318508-1cdbad80ad38?q=80&w=500" alt="Маргарита">
+                <h3>Маргарита</h3>
+                <p>Класика: томати, моцарела, базилік.</p>
+                <span class="price">180 грн</span>
+            </div>
+            <div class="pizza-card">
+                <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?q=80&w=500" alt="Пепероні">
+                <h3>Пепероні</h3>
+                <p>Гострі ковбаски пепероні та багато сиру.</p>
+                <span class="price">220 грн</span>
+            </div>
+            <div class="pizza-card">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=500" alt="Чотири сири">
+                <h3>Чотири сири</h3>
+                <p>Пармезан, горгонзола, моцарела, ементаль.</p>
+                <span class="price">250 грн</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="registration" class="page">
+        <div class="form-container">
+            <h1>Приєднуйся до клубу</h1>
+            <form id="regForm">
+                <input type="text" id="userName" placeholder="Ваше ім'я" required>
+                <input type="email" id="userEmail" placeholder="Email" required>
+                <button type="submit">Зареєструватися</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="admin" class="page">
+        <h1>Зареєстровані клієнти</h1>
+        <table id="userTable">
+            <thead>
+                <tr>
+                    <th>Ім'я</th>
+                    <th>Email</th>
+                    <th>Дія</th>
+                </tr>
+            </thead>
+            <tbody>
+                </tbody>
+        </table>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

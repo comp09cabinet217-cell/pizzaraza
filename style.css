@@ -1,0 +1,121 @@
+:root {
+    --red: #e63946;
+    --white: #ffffff;
+    --light-grey: #f8f9fa;
+    --dark: #1d3557;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: var(--light-grey);
+}
+
+nav {
+    background-color: var(--red);
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav .logo { font-size: 1.5rem; font-weight: bold; }
+nav span { color: var(--dark); }
+
+nav ul { list-style: none; display: flex; margin: 0; }
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover { opacity: 0.8; }
+
+.page { display: none; padding: 50px 5%; animation: fadeIn 0.5s; }
+.page.active { display: block; }
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+h1 { text-align: center; color: var(--red); }
+
+/* Картки меню */
+.pizza-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.pizza-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    padding-bottom: 20px;
+    border: 1px solid #eee;
+}
+
+.pizza-card img { width: 100%; height: 200px; object-fit: cover; }
+.price { color: var(--red); font-weight: bold; font-size: 1.2rem; }
+
+/* Форма */
+.form-container {
+    max-width: 400px;
+    margin: 0 auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 2px solid #eee;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: var(--red);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+/* Таблиця */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 15px;
+    border: 1px solid #eee;
+    text-align: left;
+}
+
+th { background-color: var(--red); color: white; }
+
+.btn-delete {
+    background: #555;
+    width: auto;
+    padding: 5px 10px;
+    font-size: 0.8rem;
+}
